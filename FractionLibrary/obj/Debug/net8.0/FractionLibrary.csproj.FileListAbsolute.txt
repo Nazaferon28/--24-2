@@ -1,0 +1,11 @@
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\bin\Debug\net8.0\FractionLibrary.deps.json
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\bin\Debug\net8.0\FractionLibrary.dll
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\bin\Debug\net8.0\FractionLibrary.pdb
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.AssemblyInfoInputs.cache
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.AssemblyInfo.cs
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.csproj.CoreCompileInputs.cache
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.dll
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\refint\FractionLibrary.dll
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\FractionLibrary.pdb
+C:\Users\danyz\Desktop\C#_1\FractionLibrary\FractionLibrary\obj\Debug\net8.0\ref\FractionLibrary.dll
